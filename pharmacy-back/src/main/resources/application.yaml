@@ -4,8 +4,8 @@ spring:
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
     url: jdbc:mysql://localhost:3306/pharmacy
-    username: ${DB_USER:root}
-    password: ${DB_PW:1111}
+    username: ${DB_USER}
+    password: ${DB_PW}
   jpa:
     hibernate:
       ddl-auto: update
@@ -13,3 +13,12 @@ spring:
       hibernate:
         show_sql: true
         format_sql: true
+kakao:
+  rest:
+    api:
+      key: ${KAKAO_REST_API_KEY}
+
+# 우리 프로젝트의 로그 레벨
+logging:
+  level:
+    com.my.pharmacy_back: debug
